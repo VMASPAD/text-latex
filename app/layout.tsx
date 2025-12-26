@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     title: "Text-LaTeX Editor",
     description: "Write beautiful documents with mathematical equations. Export to LaTeX instantly.",
     type: "website",
+    
   },
 };
 

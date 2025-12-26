@@ -1,3 +1,5 @@
+<p style="text-align: center;"><img src="./icon.svg"/></p>
+
 # Text-LaTeX Editor
 
 A modern rich text editor built with **Next.js**, **Lexical**, and **KaTeX** that supports LaTeX equation rendering and export.
